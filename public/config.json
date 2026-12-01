@@ -1,5 +1,5 @@
 {
-    "gateway":  "https://floral-tide-enhanced-mercury.trycloudflare.com",
-    "updated":  "2026-12-01T08:38:00Z",
+    "gateway":  "",
+    "updated":  "2026-12-01T12:55:51Z",
     "note":  "Written by deploy/start-public.ps1 on the operator PC: the Cloudflare tunnel address of the AI gateway, or empty while the PC is offline."
 }
